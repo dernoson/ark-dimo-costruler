@@ -38,6 +38,11 @@ direction_cue:
   marker_left: [-47, -12]
   marker_right: [11, 51]
 
+# is_paused from the top-right pause button glyph (core/pause_button.py). Its box is computed from
+# the frame size and ui_scaler, not from pause_indicator_roi. Measured on six Global 1920x1080
+# UI 90% recordings 2026-12-21 (188,751 frames): running 621..661, paused 388..471, side view < 30.
+pause_button: true
+
 # Top-right play/pause button icon region
 pause_indicator_roi:
   x: 1780
